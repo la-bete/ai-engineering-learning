@@ -1,2 +1,3 @@
 .lesson-screen/
 .venv/
+__pycache__/
