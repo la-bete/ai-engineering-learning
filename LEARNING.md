@@ -40,5 +40,6 @@ Ship an AI product. Build goal: not sure yet; to be decided as the path unfolds.
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
 | 2026-11-02 | 01-math-foundations/01-linear-algebra-intuition | 3/3 | Strong on dot product, cosine, rotation, rank. LoRA only clicked after plain-language explanation (model = knobs, frozen weights + small patch). Slipped on a sign in a dot product (-0.09) and mixed up A·C vs B·C once. Code in practice/p01-l01/. |
+| 2026-11-22 | 01-math-foundations/02-vectors-matrices-operations | 2/2 | Warm-up 2/2. Solid on shape rule, matmul by hand, det/transpose/inverse. Guessed broadcasting a (4,3)+(2,) pads with zeros (it errors). Forgot to add bias in hand layer calc (0.19 vs 0.29). Wrote the matmul shape check unaided. Set up .venv with numpy. Code in practice/p01-l02/. |
 
 ## Review queue
