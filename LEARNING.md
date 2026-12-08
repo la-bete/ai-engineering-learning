@@ -9,7 +9,7 @@ Ship an AI product. Build goal: not sure yet; to be decided as the path unfolds.
 - Date: 2026-10-31
 - Score: 4/10 (Math & Statistics 1/2, Classical ML 1/2, Deep Learning 0/2, NLP & Transformers 0/2, Applied AI 2/2)
 - Entry point: Phase 3: Deep Learning Core
-- Pace: ~5 h/week
+- Pace: ~15 h/week
 
 ## Path
 | Phase | Name | Status | Est. hours |
@@ -41,5 +41,7 @@ Ship an AI product. Build goal: not sure yet; to be decided as the path unfolds.
 |------|--------|------|------|
 | 2026-11-02 | 01-math-foundations/01-linear-algebra-intuition | 3/3 | Strong on dot product, cosine, rotation, rank. LoRA only clicked after plain-language explanation (model = knobs, frozen weights + small patch). Slipped on a sign in a dot product (-0.09) and mixed up A·C vs B·C once. Code in practice/p01-l01/. |
 | 2026-11-22 | 01-math-foundations/02-vectors-matrices-operations | 2/2 | Warm-up 2/2. Solid on shape rule, matmul by hand, det/transpose/inverse. Guessed broadcasting a (4,3)+(2,) pads with zeros (it errors). Forgot to add bias in hand layer calc (0.19 vs 0.29). Wrote the matmul shape check unaided. Set up .venv with numpy. Code in practice/p01-l02/. |
+| 2026-12-08 | 01-math-foundations/03-matrix-transformations | 2/3 | Taught in the browser lesson screen. Warm-up 1/2 (said identity has distinct diagonal entries). Reads matrices by columns well after column-vector notation was made explicit; called reflection a 'push'; didn't know the minus sign of det = flip. Eigenvalues via trace/det correct. Needed refreshers on unit vectors and on why rotations have no real eigenvector. Raised coordinates to powers instead of scaling the vector by λ^n. Quiz miss: eigendecomposition = 'two rotations'. Code in practice/p01-l03/. |
 
 ## Review queue
+- 01-math-foundations/03-matrix-transformations: eigendecomposition A = V D V⁻¹ means stretch along eigenvector directions by the eigenvalues (picked 'two rotations' in the quiz).
